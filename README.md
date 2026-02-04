@@ -4,8 +4,7 @@
 - 🌱 I’m continuously learning more about **frontend & fullstack development**, including modern frameworks, tooling, and best practices
 - 🛠️ I enjoy building everything from landing pages and portfolios to more advanced web platforms
 - 📲 You can reach me on LinkedIn  
-  <a href="https://www.linkedin.com/in/michaelfiring/?originalSubdomain=no" target="blank">
-    <img align="center"
+  <a href="https://www.linkedin.com/in/michaelfiring/?originalSubdomain=no" target="blank">  <img align="center"
       src="https://img.icons8.com/fluency/48/000000/linkedin.png"
       alt="LinkedIn" height="18" width="18" />
 
